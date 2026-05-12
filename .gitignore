@@ -1,0 +1,31 @@
+# Compiled executables
+multiplicacao_base_O0
+multiplicacao_base_O2
+multiplicacao_base_O3
+multiplicacao_base_O3_avx2
+multiplicacao_tamanhos
+multiplicacao_tamanhos_scalar
+multiplicacao_aligned
+multiplicacao_melhorada
+
+# Assembly files
+*.s
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Benchmark results (raw data)
+resultados/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Relatórios e Scripts utilitários
+*.docx
+*.pdf
+*.txt
+gerador.py
